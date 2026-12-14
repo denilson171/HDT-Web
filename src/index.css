@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body,
+  #root {
+    @apply font-sans;
+  }
+
+  body {
+    @apply m-0 min-w-[320px] min-h-screen bg-canvas text-ink text-sm leading-normal antialiased;
+  }
+
+  button {
+    @apply cursor-pointer;
+  }
+}
+
+@layer utilities {
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+.recharts-wrapper,
+.recharts-surface {
+  overflow: visible;
+}
+
+.recharts-cartesian-axis-tick-value,
+.recharts-label,
+.recharts-tooltip-wrapper {
+  font-family: 'Arimo', Arial, sans-serif;
+}
